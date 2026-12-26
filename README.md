@@ -1,26 +1,27 @@
-# E-Portfolio — Génie Électrique, INP-ENSEEIHT
+# Camila Lopes Lima — E-Portfolio
 
-Site statique (HTML/CSS/JavaScript purs), bilingue FR / EN, prêt pour GitHub Pages.
+Site statique bilingue (français / anglais), sans dépendances, prêt à être déployé sur GitHub Pages.
 
 ## Structure
 ```
-eportfolio/
-├── index.html      structure de la page
-├── style.css       apparence
-├── script.js       CONTENU (FR + EN) et comportements  ← fichier à éditer
-├── README.md
-└── assets/
-    ├── images/     photo.jpg, images de projets
-    └── documents/  cv.pdf, rapports
+index.html
+style.css
+script.js
+README.md
+assets/
+  images/photo.jpg
+  documents/cv.pdf
 ```
 
-## Personnaliser
-1. Ouvrez `script.js` : tout le contenu est en haut du fichier.
-2. `PROFILE` : nom, e-mail, GitHub, LinkedIn.
-3. Remplacez les textes entre `[crochets]` dans les blocs `fr` ET `en`.
-4. Photo : `assets/images/photo.jpg`. CV : `assets/documents/cv.pdf` (nom exact).
-5. Image d'un projet : déposez-la dans `assets/images/` puis renseignez `img:"assets/images/mon-image.jpg"`.
-   Lien d'un projet : `link:"https://github.com/..."`.
-6. Supprimez l'étiquette « EXEMPLE » en retirant la ligne `<span class="demo">` dans `script.js` quand les projets sont réels.
+## Consulter le site
+Ouvrir `index.html` dans un navigateur. Les deux langues sont disponibles et le CV peut être consulté ou téléchargé depuis la dernière section de la page.
 
-Aucune installation requise : double-cliquez sur `index.html` pour tester en local.
+## Mettre à jour le site
+- Modifier les informations de contact dans `PROFILE` et les textes français et anglais dans `T`, en haut de `script.js`.
+- Remplacer `assets/documents/cv.pdf` par la version actualisée du CV en conservant ce nom.
+- Pour illustrer un projet, ajouter une image dans `assets/images/` et renseigner la propriété `img` du projet dans les deux langues. Pour ajouter un rapport ou un dépôt, renseigner la propriété `link`.
+
+## Déploiement
+Copier le contenu de ce dossier dans le dépôt GitHub qui héberge l'e-portfolio, en conservant la structure des dossiers. Si GitHub Pages y est déjà configuré, publier les modifications dans la branche et le dossier utilisés par le site.
+
+Le PDF fourni est reproduit à l'identique. La photo est celle incluse dans ce PDF.

@@ -3,22 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>E-Portfolio · Génie Électrique · INP-ENSEEIHT</title>
-<meta name="description" content="E-Portfolio d'une étudiante en Génie Électrique à l'INP-ENSEEIHT, Toulouse.">
+<title>Camila Lopes Lima · E-Portfolio | Génie électrique</title>
+<meta name="description" content="Portfolio de Camila Lopes Lima, élève-ingénieure à Toulouse INP – ENSEEIHT et étudiante à l’UFSC : automatique, génie électrique et projets techniques.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="nav">
-  <a class="brand" href="#accueil" id="brand">E-Portfolio</a>
-  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <a class="brand" href="#accueil" id="brand">Camila Lopes Lima</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
   <nav id="menu" aria-label="Navigation principale">
     <a href="#apropos" data-i18n="nav_about"></a>
     <a href="#parcours" data-i18n="nav_edu"></a>
     <a href="#competences" data-i18n="nav_skills"></a>
     <a href="#projets" data-i18n="nav_projects"></a>
     <a href="#experiences" data-i18n="nav_exp"></a>
-    <a href="#cv" data-i18n="nav_cv"></a>
     <a href="#contact" data-i18n="nav_contact"></a>
+    <a href="#cv" data-i18n="nav_cv"></a>
     <div class="lang" role="group" aria-label="Langue"><button data-lang="fr">FR</button><button data-lang="en">EN</button></div>
   </nav>
 </header>
@@ -40,7 +40,7 @@
 <section id="apropos" class="wrap">
   <h2 data-i18n="nav_about"></h2>
   <div class="grid2">
-    <figure class="photo" id="photoBox"><img src="assets/images/photo.jpg" alt="" id="photo" onerror="this.parentNode.classList.add('empty')"><figcaption data-i18n="photo_hint"></figcaption></figure>
+    <figure class="photo" id="photoBox"><img src="assets/images/photo.jpg" alt="Camila Lopes Lima" id="photo" width="413" height="531" onerror="this.parentNode.classList.add('empty')"><figcaption data-i18n="photo_hint"></figcaption></figure>
     <div class="about" id="about"></div>
   </div>
 </section>
@@ -67,21 +67,20 @@
   <div class="cards" id="experiences"></div>
 </section>
 
-<section id="cv" class="alt"><div class="wrap center">
-  <h2 data-i18n="nav_cv"></h2>
-  <p data-i18n="cv_desc"></p>
-  <div class="btns">
-    <a class="btn primary" id="cvView" href="assets/documents/cv.pdf" target="_blank" rel="noopener" data-i18n="cv_view"></a>
-    <a class="btn ghost-dark" id="cvDl" href="assets/documents/cv.pdf" download data-i18n="cv_dl"></a>
-  </div>
-  <p class="note" id="cvMsg" hidden></p>
-</div></section>
-
 <section id="contact" class="dark"><div class="wrap center">
   <h2 data-i18n="nav_contact"></h2>
   <p data-i18n="contact_desc"></p>
   <ul class="contacts" id="contacts"></ul>
 </div></section>
+<section id="cv" class="alt cv-section"><div class="wrap center">
+  <h2 data-i18n="nav_cv"></h2>
+  <p data-i18n="cv_desc"></p>
+  <div class="btns">
+    <a class="btn primary" id="cvView" href="assets/documents/cv.pdf" target="_blank" rel="noopener" data-i18n="cv_view"></a>
+    <a class="btn ghost-dark" id="cvDl" href="assets/documents/cv.pdf" download="CV_Camila_Lopes_Lima.pdf" data-i18n="cv_dl"></a>
+  </div>
+</div></section>
+
 </main>
 
 <footer><span id="year"></span> · <span data-i18n="footer"></span></footer>
